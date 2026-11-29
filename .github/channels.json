@@ -142,6 +142,17 @@
       "source": "app-0.5.2-alpha.2927",
       "sha": "7bef863197f53e3a9b5eaef5ecf1d36a4749d84e",
       "version_bump": "0.5.2 -> 0.5.3"
+    },
+    {
+      "channel": "stable",
+      "proposed": "2026-11-29T11:48:31Z",
+      "version": "0.5.2",
+      "tag": "app-0.5.2",
+      "base_version": "0.5.2",
+      "build": "2927",
+      "source": "app-0.5.2-beta.1",
+      "sha": "7bef863197f53e3a9b5eaef5ecf1d36a4749d84e",
+      "soak_override": "Owner approved immediate Stable promotion of the verified Poki 0.5.2 build 2927."
     }
   ]
 }
